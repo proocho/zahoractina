@@ -47,3 +47,8 @@ a [rozhovorov v Denníku N](https://dennikn.sk/4637285/zahoraci-vravia-ze-maju-n
 
 Nárečové slová, na ktoré sa hovoriaci dostal otázku, či ich pozná, boli vybrané pomocou slovníkov
 [zahorie.eu](https://zahorie.eu) a [narecie.sk](https://www.narecie.sk). Obsah týchto slovníkov tu nie je, len slová, ktoré prešli.
+
+## Licencia
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.sk). Môžeš to používať, šíriť aj upravovať, stačí uviesť zdroj:
+„Záhoráčtina, proocho, https://github.com/proocho/zahoractina“.
