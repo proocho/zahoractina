@@ -99,7 +99,7 @@ Doma sem jí šecko ukázal a napísal na papír, co a jak. Na druhý deň volá
 | 9 | Dobrú chuť! | Dobrú chut! |
 | 10 | Na zdravie! (pri kýchnutí) | Pozdrav Pámbu! |
 | 11 | Všetko najlepšie k narodeninám! | Šecko najlepší k narodzeninám! |
-| 12 | Šťastný nový rok a veľa zdravia! | Ščasný nový rok a moc zdraví! |
+| 12 | Šťastný nový rok a veľa zdravia! | Ščasný nový rok a hodne zdravja! |
 | 13 | Tak ja už idem. Dobrú noc! | Tak já už idem. Dobrú noc! |
 
 ## Tata a tlačáreň
@@ -359,3 +359,16 @@ Doma sem jí šecko ukázal a napísal na papír, co a jak. Na druhý deň volá
 | 7 | Strýko sa tak smial, až spadol do vody. | Strýc sa tak smíl, až spadel do vody. |
 | 8 | Domov sme išli mokrí a hladní. | Dom sme išli mokrí a hladní. |
 | 9 | (zo srandy, strýko) „Ty si teda chytil kapra! Len ho treba zašnurovať!“ | „Tys teda chyciu kapra! Enem ho treba zašnúrovat!“ |
+
+## Na kole k Moravje
+
+| č. | slovensky | záhorácky |
+|---|---|---|
+| 1 | V lete sme išli na bicykloch k Morave. | V léce sme jeli na kolách k Moravje. |
+| 2 | Cestou som dostal defekt a nemal som pumpu. | Cestú sem dostal defekt a nemjel sem pumpu. |
+| 3 | Žena povedala, že ma počká v krčme. | Žena povidala, že mja počká v šenku. |
+| 4 | Tlačil som bicykel päť kilometrov a bolo strašne teplo. | Tlačil sem kolo pjet kilometrú a bylo strašne horko. |
+| 5 | Keď som prišiel, mala už druhé pivo a ja som nemal ani na jedno. | Ket sem došel, mjela už druhé pivo a já sem nemjel ani na jedno. |
+| 6 | „Peňaženku som nechal doma na stole.“ | „Šrajtoflu sem nechal doma na stole.“ |
+| 7 | Večer nás domov zobral sused autom. | Večer nás dom zebral súsed autem. |
+| 8 | (zo srandy, sused) „Ty si teda cyklista! Viac si tlačil, než si sa viezol!“ | „No ty si teda cyklista! Vícs tlačiu, nežs jeu!“ |

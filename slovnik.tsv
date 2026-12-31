@@ -7,6 +7,7 @@ alebo	alebo	Sceš pivo, alebo víno?	potvrdené
 bábovka	kugluf		prešlo		
 bez	bez	bez teho, beze mňa	prešlo		
 bežať	utekat		potvrdené		
+bicykel	kolo	Jeli sme na kolách.	potvrdené		
 blízko	blízko		prešlo		
 brat	bratr	mladší bratr	prešlo		
 brzdiť	brzdzit		potvrdené	hamovat	
@@ -115,7 +116,7 @@ keď	ket		prešlo
 kedy	kedy	Kedy dojdeš?	prešlo		
 klamať	cigánit		prešlo		
 koláč	koláč	makový koláč	prešlo		
-koleso	kolo		prešlo		
+koleso	kolo		potvrdené		
 koľko	kolko	Kolko to stálo?	prešlo		
 komora	špajza		prešlo		
 kôň	kúň		prešlo		
@@ -402,6 +403,7 @@ veď	šak	Šak ju máš na hlave!	prešlo
 vedia	vjedzá		prešlo		
 vedľa	vedla	bývá vedla	prešlo		
 vedro	kíbl		prešlo		
+veľa	hodne	Ščasný nový rok a hodne zdravja!	potvrdené		
 veľa	moc	moc ludzí	prešlo		
 veľký	velký	velký pes	prešlo		
 vetrať	luftovat		prešlo		
@@ -444,6 +446,7 @@ zástera	fjertoch		prešlo
 zatiaľ	zatím		potvrdené		
 zavrieť	zavrít		prešlo		
 zažať svetlo	rožnút		prešlo		
+zdravie	zdraví, hodne zdravja		prešlo		
 zdravý	zdravý		prešlo		
 žehlička	piglajz		prešlo		
 zemiak	grumbír		potvrdené	krumpole (Malacko), erteple (Senicko)	bez množného čísla

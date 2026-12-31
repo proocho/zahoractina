@@ -53,7 +53,7 @@ Nie všetko sa mäkčí: `studená, ťažký`. České `ř, ě, ou` ani `jsem` s
 ## Malé slová
 
 `sem` (som), `co, jak, kde, gdo, kerý, jaký, kolko, proč, proto`, `včil` (teraz), `enem` (len), `šak` (veď), `šecko`, `nic`, `neco`, `negdo`,
-`nigdo` (ale `nikomu`), `nigdy`, `dycky`, `furt`, `ešče`, `ket` (keď), `pro` (pre), `neni` (nie je), `též`, `moc` (veľa), `víc`, `akorát`, `možná`.
+`nigdo` (ale `nikomu`), `nigdy`, `dycky`, `furt`, `ešče`, `ket` (keď), `pro` (pre), `neni` (nie je), `též`, `moc, hodne` (veľa), `víc`, `akorát`, `možná`.
 
 - `lebo` znamená pretože. V otázke je `alebo`.
 - `tady` je kde, `sem` je kam: `Je to tady. Poď sem!`
@@ -69,7 +69,8 @@ Nie všetko sa mäkčí: `studená, ťažký`. České `ř, ě, ou` ani `jsem` s
 - Rozkaz: `poď, budz cicho, povjedz, nechaj, zeber si, dojdzite, neríčte`.
 
 **`-s` v 2. osobe minulého času** sa lepí na sloveso alebo na prvé slovo: `Skúšals to? Užs jedel? Šaks nic nezedel! Tys teda nakúpiu!`
-Stačí raz za vetu a `sa` ide za ním: `Tys sa najedel. Víc vypils, než navaril.`
+Potom `sa` ide za ním: `Tys sa najedel.`
+Lepí sa aj na malé slovo na začiatku každej časti: `Vícs tlačil, nežs jel.`
 Keď je `si` hlavné sloveso, ostáva samo: `No ty si teda majstr!`
 
 **Slovosled:** `sem/sme/bych > sa/si > mi/ti/mu > ho/to` na druhom mieste: `Tak sem sa mu to snažil povidat.`
